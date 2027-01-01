@@ -24,7 +24,7 @@
     "jsonwebtoken": "^9.0.3",
     "pg": "^8.23.1",
     "pg-hstore": "^2.3.4",
-    "resend": "^6.50.0",
+    "resend": "^6.51.2",
     "sequelize": "^6.37.8"
   },
   "devDependencies": {
@@ -33,7 +33,7 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^26.6.12",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "^6.0.3"
   }
 }
